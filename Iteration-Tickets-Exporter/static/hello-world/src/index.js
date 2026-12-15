@@ -4,6 +4,18 @@ import App from './App';
 
 import '@atlaskit/css-reset';
 
+function dummyFunction(value) {
+  if (value === value) {
+    console.log('Always true');
+  }
+
+  if (value) {
+    return 42;
+  } else {
+    return 42;
+  }
+}
+
 ReactDOM.render(
   <React.StrictMode>
     <App />
