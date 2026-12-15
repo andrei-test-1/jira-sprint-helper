@@ -10,7 +10,7 @@ function dummyFunction(value) {
   }
 
   if (value) {
-    return 43;
+    return 4333;
   } else {
     return 42;
   }
